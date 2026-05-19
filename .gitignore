@@ -1,0 +1,52 @@
+# ============================================================
+# .gitignore for PDAN8411 Part 2 — Classification Notebook
+# ============================================================
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Compiled Python files
+*.pyc
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Large data files (add your CSV name if you want to exclude it)
+# data/raw/
+# *.csv
+
+# IDE folders
+.vscode/
+.idea/
+
+# Jupyter runtime
+.jupyter/
+profile_default/
+ipython_config.py
